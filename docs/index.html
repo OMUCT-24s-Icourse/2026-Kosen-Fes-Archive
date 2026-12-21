@@ -1,69 +1,141 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>学祭展示アーカイブ 2026 | Yukai Archive</title>
-    <meta name="description" content="2026年の学祭で展示した作品を紹介するYukai Archiveです。">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <script src="./assets/js/script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">本文へ移動</a>
-    <header class="site-header container">
-      <a class="site-name" href="./">Yukai Archive</a>
-      <nav aria-label="メインナビゲーション">
-        <a href="#exhibits">展示一覧</a>
-        <a href="#about">開催情報</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b090b">
+  <title>誘界 — ゆうかい | 2026 高専祭 展示アーカイブ</title>
+  <meta name="description" content="いつもの校舎が、帰れない場所になる。大阪公立大学工業高等専門学校・3年知能情報コースによるVRホラーゲーム『誘界』。2026年高専祭の展示と制作の記録。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="誘界 — ゆうかい | 2026 高専祭">
+  <meta property="og:description" content="学校の二階。懐中電灯と時計を手に、10分以内の脱出を目指すVRホラー。">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/yukai-mincho.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="./" aria-label="誘界 トップページ">誘界<span lang="en">YUKAI</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>メニュー</button>
+      <nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+        <a href="#about">誘界について</a><a href="#gallery">校内の記録</a><a href="#guidebook">ガイドブック</a><a href="#production">制作の記録</a>
       </nav>
-    </header>
-
-    <main id="main" class="container">
-      <section class="hero" aria-labelledby="page-title">
-        <p class="eyebrow">Festival exhibition / 2026</p>
-        <h1 id="page-title">学祭の展示を、<br>ここに残そう。</h1>
-        <!-- TODO: 団体名や展示全体の紹介文に置き換える -->
-        <p class="lead">2026年の学祭で展示した作品と、その制作の記録をまとめるページです。</p>
-        <a class="button" href="#exhibits">展示を見る <span aria-hidden="true">↗</span></a>
-      </section>
-
-      <section id="exhibits" class="section" aria-labelledby="exhibits-title">
-        <div class="section-heading">
-          <p class="eyebrow">Exhibitions</p>
-          <h2 id="exhibits-title">展示一覧</h2>
+      <span class="header-edition" lang="en">KOSEN FES 2026</span>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"><img src="./assets/images/yukai/key-visual.webp" alt="" width="1254" height="1254" fetchpriority="high"></div>
+      <div class="hero-seam" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">2026 高専祭 展示作品 <span>／</span> VR HORROR</p>
+          <h1 id="hero-title"><img class="hero-logo" src="./assets/images/yukai/logo.webp" alt="誘界（ゆうかい）" width="1000" height="667"></h1>
+          <p class="hero-roman" lang="en">Y U K A I</p>
+          <p class="hero-tagline">いつもの校舎が、<br>帰れない場所になる。</p>
+          <p class="hero-description">懐中電灯と時計を手に、<br>あなたは、この校舎から抜け出せるか。</p>
+          <div class="hero-actions"><a class="button button-primary" href="#about">誘界の世界へ</a><a class="text-link" href="#gallery">校内の記録を見る</a></div>
         </div>
-        <p class="muted">現在は構成確認用のサンプルです。実際の展示情報に置き換えてください。</p>
-        <ul class="exhibit-grid">
-          <!-- TODO: このliを複製し、展示名・説明・リンクを編集する -->
-          <li class="exhibit-card">
-            <div class="image-placeholder" aria-hidden="true">展示写真</div>
-            <div class="card-body">
-              <p class="eyebrow">Sample</p>
-              <h3><a href="./exhibits/sample/">展示タイトル（サンプル）</a></h3>
-              <p>作品の内容や見どころを、ここに短く紹介します。</p>
-            </div>
-          </li>
-        </ul>
-      </section>
-
-      <section id="about" class="section" aria-labelledby="about-title">
-        <div class="section-heading">
-          <p class="eyebrow">About the festival</p>
-          <h2 id="about-title">開催情報</h2>
+        <p class="hero-whisper" aria-hidden="true">おくのへやで<br>まってるよ</p>
+        <div class="hero-bottom"><p>学校探索型 VRホラー<span>制限時間 10分</span></p><a class="scroll-cue" href="#about"><span lang="en">SCROLL TO EXPLORE</span><span class="scroll-line" aria-hidden="true"></span></a></div>
+      </div>
+    </section>
+    <section id="about" class="section about-section" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div><p class="eyebrow">ABOUT THE GAME</p><h2 id="about-title" class="statement">知っている場所。<br>知らない、<span class="accent-text">気配。</span></h2></div>
+        <div class="about-copy">
+          <p class="intro-line">下校のチャイム。見慣れた廊下。<br>その先は、もう日常ではない。</p>
+          <p>『誘界』は、学校の二階を舞台にしたVRホラーゲームです。暗い廊下と教室を探索し、手掛かりを集めて、10分以内の脱出を目指します。</p>
+          <p>頼れるのは、懐中電灯の明かりと、手元で進む懐中時計。扉から漏れる光、遠くで鳴る物音。その小さな違和感が、あなたを校舎の奥へと誘います。</p>
+          <p>高専祭での展示は終了しました。このサイトでは、ゲーム画面や公式ガイドブックを通して、作品の世界と制作の記録を紹介しています。</p>
+          <dl class="game-facts"><div><dt>ジャンル</dt><dd>学校探索・脱出ホラー</dd></div><div><dt>操作環境</dt><dd>VR / PC</dd></div><div><dt>本編の時間制限</dt><dd>10分</dd></div></dl>
         </div>
-        <!-- TODO: 実際の学祭・団体の情報を入力する -->
-        <dl class="info-list">
-          <div><dt>学祭名</dt><dd>学祭名を入力</dd></div>
-          <div><dt>開催日</dt><dd>2026年の開催日を入力</dd></div>
-          <div><dt>会場</dt><dd>会場名を入力</dd></div>
-          <div><dt>出展団体</dt><dd>団体名を入力</dd></div>
-        </dl>
-      </section>
-    </main>
-
-    <footer class="site-footer container">
-      <p>Yukai Archive · 2026</p>
-      <a href="#main">ページの先頭へ ↑</a>
-    </footer>
-  </body>
+      </div>
+      <div class="container experience-list">
+        <article><h3>照らす。</h3><p>懐中電灯の届く範囲だけが見える。<br>暗闇の奥に、目を凝らす。</p></article>
+        <article><h3>探す。</h3><p>扉を開け、ロッカーを調べる。<br>脱出への手掛かりは、校舎の中に。</p></article>
+        <article><h3>逃げる。</h3><p>懐中時計の針は止まらない。<br>帰り道を見つける、その時まで。</p></article>
+      </div>
+    </section>
+    <section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">SCENES FROM THE OTHER SIDE</p><h2 id="gallery-title">校内の記録</h2></div><p class="section-note">ゲーム内・開発時の画面<br>画像を選ぶと大きく表示できます。</p></div>
+        <div class="gallery-grid">
+          <figure class="gallery-featured">
+            <a class="gallery-link" href="./assets/images/yukai/lockers.webp" data-gallery data-caption="懐中電灯が照らすロッカー室。開けるまで、中は分からない。"><img src="./assets/images/yukai/lockers.webp" alt="懐中電灯に照らされたロッカー室。左右にロッカーが並び、窓の外に赤い空が見える。" width="1440" height="1080" loading="lazy"><span class="image-expand" aria-hidden="true">拡大</span></a>
+            <figcaption><span>ロッカー室</span><span lang="en">IN-GAME CAPTURE</span></figcaption>
+          </figure>
+          <figure>
+            <a class="gallery-link" href="./assets/images/yukai/courtyard.webp" data-gallery data-caption="見慣れた校舎と、赤黒い空。窓の向こうにも、いつもと違う景色がある。"><img src="./assets/images/yukai/courtyard.webp" alt="窓から見た中庭。向かいの校舎の上に赤黒い雲が広がっている。" width="1600" height="1000" loading="lazy"><span class="image-expand" aria-hidden="true">拡大</span></a>
+            <figcaption><span>窓の向こう</span><span lang="en">DEVELOPMENT CAPTURE</span></figcaption>
+          </figure>
+          <figure>
+            <a class="gallery-link" href="./assets/images/yukai/watch.webp" data-gallery data-caption="長針が一周するまでの10分。残された時間は、手元の懐中時計で確かめる。"><img src="./assets/images/yukai/watch.webp" alt="暗いロッカー室で掲げた金色の懐中時計。文字盤に赤い針が伸びている。" width="1440" height="1080" loading="lazy"><span class="image-expand" aria-hidden="true">拡大</span></a>
+            <figcaption><span>時を刻むもの</span><span lang="en">IN-GAME CAPTURE</span></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-footnote">画像は開発時の記録です。展示時の画面とは一部異なる場合があります。</p>
+      </div>
+    </section>
+    <section class="letter-section" aria-label="置き手紙">
+      <img src="./assets/images/yukai/letter.webp" alt="" width="1800" height="832" loading="lazy">
+      <div class="letter-content"><p class="eyebrow">A LETTER LEFT BEHIND</p><blockquote>おくのへやで<br>まってるよ</blockquote><p>机の上には、一通の手紙が残されていた。</p></div>
+    </section>
+    <section id="guidebook" class="section guidebook-section" aria-labelledby="guidebook-title">
+      <div class="container book-grid">
+        <div class="book-visual"><a href="./assets/documents/yukai-official-guidebook.pdf" target="_blank" rel="noopener" aria-label="誘界 オフィシャルガイドブックを別タブで開く"><img src="./assets/images/yukai/guidebook-cover.webp" alt="誘界 オフィシャルガイドブックの表紙" width="708" height="1000" loading="lazy"></a></div>
+        <div class="book-copy">
+          <h2 id="guidebook-title">公式ガイドブック</h2>
+          <p>あの女の子のこと。校舎に残されたもの。<br>そして、『誘界』ができるまで。</p>
+          <p>世界観・キャラクター設定、参加者によるスペシャルイラスト、約半年にわたる制作の裏側を、一冊にまとめました。</p>
+          <ul class="book-topics" aria-label="収録内容"><li>世界観・登場人物</li><li>ゲーム内資料</li><li>スペシャルイラスト</li><li>制作過程・クレジット</li></ul>
+          <p class="spoiler-note">物語や演出の内容を含みます。</p>
+          <div class="book-actions"><a class="button button-primary" href="./assets/documents/yukai-official-guidebook.pdf" target="_blank" rel="noopener">ガイドブックを読む<span class="sr-only">（PDF・別タブ）</span></a><a class="text-link" href="./assets/documents/yukai-official-guidebook.pdf" download>PDFを保存</a></div>
+          <p class="file-meta">PDF / 全28ページ / 約37 MB</p>
+        </div>
+      </div>
+    </section>
+    <section id="controls" class="section controls-section" aria-labelledby="controls-title">
+      <div class="container controls-grid">
+        <div class="controls-intro"><p class="eyebrow">GAME CONTROLS</p><h2 id="controls-title">ゲームの操作</h2><p>校舎を探索するときの、VR版とPC版の基本操作です。</p><p class="muted">懐中電灯と時計は、ゲーム内で手に入れてから使えるようになります。</p></div>
+        <div>
+          <fieldset class="control-switch" hidden><legend class="sr-only">操作環境を選択</legend><input type="radio" id="mode-vr" name="control-mode" value="vr" checked aria-controls="controls-vr"><label for="mode-vr">VR</label><input type="radio" id="mode-pc" name="control-mode" value="pc" aria-controls="controls-pc"><label for="mode-pc">PC</label></fieldset>
+          <div id="controls-vr" data-control-panel="vr"><h3 class="control-heading">Quest コントローラー</h3><dl class="control-list"><div><dt>移動 / 旋回</dt><dd>左 / 右スティック</dd></div><div><dt>調べる・開ける</dt><dd>右トリガー</dd></div><div><dt>懐中電灯</dt><dd>右手の A ボタン</dd></div><div><dt>時計を見る</dt><dd>左グリップを握る</dd></div><div><dt>走る</dt><dd>左トリガー</dd></div><div><dt>休止メニュー</dt><dd>左手の Y ボタン</dd></div></dl></div>
+          <div id="controls-pc" data-control-panel="pc"><h3 class="control-heading">キーボード・マウス</h3><dl class="control-list"><div><dt>移動 / 視点</dt><dd><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / マウス</dd></div><div><dt>調べる・開ける</dt><dd><kbd>E</kbd></dd></div><div><dt>懐中電灯</dt><dd><kbd>F</kbd></dd></div><div><dt>時計を見る</dt><dd><kbd>T</kbd> 長押し</dd></div><div><dt>走る</dt><dd><kbd>Shift</kbd></dd></div><div><dt>休止メニュー</dt><dd><kbd>Esc</kbd></dd></div></dl></div>
+        </div>
+      </div>
+    </section>
+    <section id="production" class="section production-section" aria-labelledby="production-title">
+      <div class="container production-grid">
+        <div class="production-image"><img src="./assets/images/yukai/corridor.webp" alt="点群や写真を参考に再構成した校舎の廊下。窓や柱が奥まで続いている。" width="1600" height="900" loading="lazy"><span lang="en">FROM A REAL SCHOOL, TO ANOTHER WORLD.</span></div>
+        <div class="production-copy"><p class="eyebrow">BEHIND THE SCENES</p><h2 id="production-title">この校舎を、<br>もうひとつの形で残す。</h2><p>「VRで何かをしたい」「校舎を使って何かをしたい」。クラスメイトとの会話から、この企画は始まりました。</p><p>移転を控えた寝屋川キャンパスの校舎を、点群データや写真をもとに再構成。見慣れた場所を、いつもとは違う体験として残した、約半年の制作記録です。</p><a class="button button-outline" href="./exhibits/yukai/">制作の記録を読む</a></div>
+      </div>
+    </section>
+    <section id="reservation-system" class="section reservation-section" aria-labelledby="reservation-title">
+      <div class="container reservation-grid">
+        <div><p class="eyebrow">BEHIND THE EXHIBITION</p><h2 id="reservation-title">待つ時間も、<br>高専祭を楽しむ時間に。</h2><p>体験の順番を待つ間も、ほかの展示を回れるように。<br>『誘界』の展示に向けて、来場者向けの予約システムも制作しました。</p><p>スマートフォンでの受付、順番の確認、メールでの呼び出し。来場者と運営の両方から、展示を支える仕組みです。</p><a class="text-link" href="./exhibits/reservation/">予約システムの制作記録</a></div>
+        <div class="queue-diagram" role="img" aria-label="受付から順番待ち、メールでの呼び出し、VR体験へとつなぐ設計">
+          <p class="eyebrow">EXHIBITION RECEPTION</p><p class="queue-title">校舎の外まで、つながる受付。</p>
+          <ol><li><span>スマートフォンで</span><strong>受付</strong></li><li><span>ほかの展示を回りながら</span><strong>順番待ち</strong></li><li><span>メールを受け取って</span><strong>呼び出し</strong></li><li><span>教室で</span><strong>VR体験</strong></li></ol>
+          <p class="file-meta">2026年展示向けシステムの設計</p>
+        </div>
+      </div>
+    </section>
+    <section class="archive-section" aria-labelledby="archive-title">
+      <div class="container archive-grid">
+        <div><p class="eyebrow">EXHIBITION ARCHIVE</p><h2 id="archive-title">2026年 高専祭の記録</h2><p>体験してくださった皆さま、<br>制作・運営に関わってくださった皆さまへ。</p><p>『誘界』の世界に足を踏み入れていただき、<br>ありがとうございました。</p></div>
+        <dl class="archive-info"><div><dt>開催日</dt><dd><time datetime="2026-11-07">2026年11月7日</time>・<time datetime="2026-11-08">8日</time></dd></div><div><dt>学校</dt><dd>大阪公立大学工業高等専門学校</dd></div><div><dt>出展</dt><dd>3年知能情報コース（3-I）</dd></div><div><dt>展示会場</dt><dd>図書館棟 2階ゼミナール室</dd></div><div><dt>制作・協力</dt><dd><a href="./exhibits/yukai/#credits">クレジットを見る</a></dd></div></dl>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer container"><a class="wordmark" href="./" aria-label="誘界 トップページ">誘界<span lang="en">YUKAI</span></a><p>2026 KOSEN FES · 3年知能情報コース</p><a href="#main">ページの先頭へ</a></footer>
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-caption">
+    <div class="dialog-toolbar"><span id="gallery-counter" class="file-meta"></span><form method="dialog"><button class="dialog-close" autofocus>閉じる <span lang="en">Esc</span></button></form></div>
+    <img id="gallery-full" alt="">
+    <div class="dialog-footer"><button type="button" data-gallery-previous>前の画像</button><p id="gallery-caption" aria-live="polite"></p><button type="button" data-gallery-next>次の画像</button></div>
+  </dialog>
+</body>
 </html>
